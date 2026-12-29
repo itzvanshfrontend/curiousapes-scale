@@ -143,6 +143,7 @@ section{position:relative}
 
 /* ---------- logos ---------- */
 .logos{padding:56px 0 72px}
+.logos .mq-track{animation-duration:80s}.logos .marquee.rev .mq-track{animation-duration:93s}
 .logos-title{text-align:center;font-size:clamp(26px,3.2vw,42px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1;margin:0 16px 34px}
 .logos-head b{color:var(--text)}
 .marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
@@ -650,7 +651,7 @@ footer a:hover{color:var(--text)}
   .lg-d{display:none}
   .lg-m{display:block}
   .logos .marquee+.marquee{margin-top:18px}
-  .logos .mq-track{gap:36px;animation-duration:38s}
+  .logos .mq-track{gap:36px;animation-duration:50s}
   .logos .mq-track img{height:42px;max-width:130px;opacity:.85}
 }
 @media (prefers-reduced-motion:reduce){
@@ -1011,18 +1012,18 @@ const RESULTS = [
 ];
 
 const CLIENTS = [
-  ["Jisora","/assets/jisora-CsnC-1mt.webp"],["Zari","/scale/assets/clients/zari.png"],["Meera Plus Size","/scale/assets/clients/meera-plus-size.png"],
-  ["Confetti","/assets/confeeti-LUNq3pvP.webp"],["Nangalia Ruchira","/assets/nangaliaruchira-B4KeGUVt.webp"],["KCPC","/scale/assets/clients/kcpc.png"],
-  ["Juniper","/assets/juniper-BbFA-7Tm.webp"],["Zolo","/assets/zolo-BASlicMw.webp"],["Ambraee","/assets/ambree-BDk8CYL-.webp"],
-  ["Baori","/assets/baori-s_jQhWnZ.webp"],["Stylox","/assets/stylox-C_wbJJdH.webp"],["Kairaus","/scale/assets/clients/kairaus.png"],
-  ["KOR","/scale/assets/clients/kor.png"],["Office and You","/scale/assets/clients/office-and-you.png"],["Aureve","/assets/aureve-BSX96e7c.webp"],
-  ["Bawali","/assets/bawali-Dt36mH7H.webp"],["Divena","/assets/divena-CC1OO3_6.webp"],["Garden Need","/assets/garden%20need%20logo-Ba6Lrbli.webp"],
-  ["Gemanifest","/assets/gemnifest-BSGzw7hA.webp"],["Naarivrse","/assets/naarivrse-DvPuS7Er.webp"],["Aqua Ace","/assets/aqua%20ace-tT05RhjU.webp"],
-  ["Authentics","/assets/authentics-C2GWRY2S.webp"],["Spiritual Senses","/assets/spritual%20senses-5Xya2lg1.webp"],["Ghumar","/assets/ghumar-DagxryhS.webp"],
-  ["Gulabi","/assets/gulabi-Bsl_tMRn.webp"],["Wagdo","/assets/wagdo-CGlHMHkY.webp"],["Ultimats","/assets/ultimats-BCi-_dbt.webp"],
-  ["Amayu","/assets/amayu-CyrgmuE4.webp"],["Baby Monk","/assets/babymonk-C3WdrYuq.webp"],["Amodini","/assets/amodini-D9TCACNg.webp"],
-  ["Kaashi","/assets/kaashi-C_ZyoW2U.webp"],["Livvasa","/assets/livvasa-Bpmwgsft.webp"],["Scintaillre","/assets/scintaillre-6cmzpZgF.webp"],
-  ["Tistabene","/assets/tistabene-BKXsE1q8.webp"],["Urban Naari","/assets/urbannaari-CF1e6Dcx.webp"],["Varaya","/assets/varaya-D-I1R5q1.webp"],
+  ["Aawari","assets/clients/aawari.png"],["Jisora","/assets/jisora-CsnC-1mt.webp"],["Zari","/scale/assets/clients/zari.png"],["Meera Plus Size","/scale/assets/clients/meera-plus-size.png"],
+  ["Confetti","/assets/confeeti-LUNq3pvP.webp"],["Rangeen Kapaas","assets/clients/rangeen-kapaas.png"],["Nangalia Ruchira","/assets/nangaliaruchira-B4KeGUVt.webp"],["KCPC","/scale/assets/clients/kcpc.png"],
+  ["Juniper","/assets/juniper-BbFA-7Tm.webp"],["Zolo","/assets/zolo-BASlicMw.webp"],["Saadgee","assets/clients/saadgee.png"],["Ambraee","/assets/ambree-BDk8CYL-.webp"],
+  ["Baori","/assets/baori-s_jQhWnZ.webp"],["Stylox","/assets/stylox-C_wbJJdH.webp"],["Kairaus","/scale/assets/clients/kairaus.png"],["Amydus","assets/clients/amydus.png"],
+  ["Babyworks","assets/clients/babyworks.png"],["KOR","/scale/assets/clients/kor.png"],["Office and You","/scale/assets/clients/office-and-you.png"],["Aureve","/assets/aureve-BSX96e7c.webp"],
+  ["Bawali","/assets/bawali-Dt36mH7H.webp"],["Bairaas","assets/clients/bairaas.png"],["Divena","/assets/divena-CC1OO3_6.webp"],["Garden Need","/assets/garden%20need%20logo-Ba6Lrbli.webp"],
+  ["Gemanifest","/assets/gemnifest-BSGzw7hA.webp"],["Naarivrse","/assets/naarivrse-DvPuS7Er.webp"],["Jeluxa","assets/clients/jeluxa.png"],["Aqua Ace","/assets/aqua%20ace-tT05RhjU.webp"],
+  ["Authentics","/assets/authentics-C2GWRY2S.webp"],["Spiritual Senses","/assets/spritual%20senses-5Xya2lg1.webp"],["Ghumar","/assets/ghumar-DagxryhS.webp"],["Krami India","assets/clients/krami-india.png"],
+  ["Madhaviya","assets/clients/madhaviya.png"],["Gulabi","/assets/gulabi-Bsl_tMRn.webp"],["Wagdo","/assets/wagdo-CGlHMHkY.webp"],["Ultimats","/assets/ultimats-BCi-_dbt.webp"],
+  ["Amayu","/assets/amayu-CyrgmuE4.webp"],["Nazaqatt","assets/clients/nazaqatt.png"],["Baby Monk","/assets/babymonk-C3WdrYuq.webp"],["Amodini","/assets/amodini-D9TCACNg.webp"],
+  ["Kaashi","/assets/kaashi-C_ZyoW2U.webp"],["Livvasa","/assets/livvasa-Bpmwgsft.webp"],["Next Phase","assets/clients/next-phase.png"],["Scintaillre","/assets/scintaillre-6cmzpZgF.webp"],
+  ["Tistabene","/assets/tistabene-BKXsE1q8.webp"],["Urban Naari","/assets/urbannaari-CF1e6Dcx.webp"],["Varaya","/assets/varaya-D-I1R5q1.webp"],["Playhaus","assets/clients/playhaus.png"],
 ];
 
 /* SERVICE DATA — taken from the client screenshots previously shown on the page */
@@ -1061,7 +1062,7 @@ const usedImgs = new Set([...HERO_A,...HERO_B].map(x=>x.id));
 const WALL_IMGS = [...Array.from({length:44},(_,i)=>I(i+1)).filter(x=>!usedImgs.has(x.id)), ...[...HERO_A,...HERO_B].reverse()];
 
 /* ============================================================ */
-const u = p => (p.startsWith("http") ? p : SITE + p);
+const u = p => (/^(http|assets\/)/.test(p) ? p : SITE + p);
 const $ = s => document.querySelector(s);
 const arrowSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" width="11" height="11"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
 
